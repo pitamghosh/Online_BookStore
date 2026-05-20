@@ -1,0 +1,13 @@
+com\mycompany\bookstore\util\DBConnection.class
+com\mycompany\bookstore\controller\LoginServlet.class
+com\mycompany\bookstore\dao\UserDAO.class
+com\mycompany\bookstore\controller\OrderServlet.class
+com\mycompany\bookstore\controller\CheckoutServlet.class
+com\mycompany\bookstore\controller\BookServlet.class
+com\mycompany\bookstore\controller\RegisterServlet.class
+com\mycompany\bookstore\model\Book.class
+com\mycompany\bookstore\controller\CartServlet.class
+com\mycompany\bookstore\controller\SearchServlet.class
+com\mycompany\bookstore\controller\AdminServlet.class
+com\mycompany\bookstore\dao\BookDAO.class
+com\mycompany\bookstore\model\User.class
